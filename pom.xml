@@ -20,7 +20,7 @@
         <spring.boot.version>4.2.0</spring.boot.version>
         <telegram.version>10.3.0</telegram.version>
         <jackson.version>2.23.0</jackson.version>
-        <poi.version>6.0.0</poi.version>
+        <poi.version>6.0.1</poi.version>
     </properties>
 
     <!-- Сохраняем согласованные версии Mockito/Byte Buddy для JDK 25.
