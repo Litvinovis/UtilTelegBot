@@ -1,6 +1,6 @@
 package com.utilteleg.bot;
 
-import com.fasterxml.jackson.databind.ObjectMapper;
+import tools.jackson.databind.json.JsonMapper;
 import com.utilteleg.bot.config.AppConfig;
 import com.utilteleg.bot.service.StatisticsService;
 import okhttp3.Dispatcher;
@@ -34,7 +34,7 @@ public class TelegramBotConfig {
 
     @Bean
     public TelegramBotsLongPollingApplication telegramPollingApplication(ScheduledExecutorService telegramPollingExecutor) {
-        return new TelegramBotsLongPollingApplication(ObjectMapper::new, new DefaultOkHttpClientCreator(),
+        return new TelegramBotsLongPollingApplication(JsonMapper::new, new DefaultOkHttpClientCreator(),
                 () -> telegramPollingExecutor);
     }
 
